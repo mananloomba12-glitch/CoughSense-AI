@@ -1,0 +1,6 @@
+librosa
+tensorflow
+numpy
+scikit-learn
+matplotlib
+streamlit>=1.41.0
